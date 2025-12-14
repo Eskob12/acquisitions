@@ -3,5 +3,5 @@ import app from './app.js';
 const PORT = process.env.PORT || 3001;
 
 app.listen(PORT, () => {
-    console.log(`Example app listening on port http://localhost:${PORT}`);
-})
+  console.log(`Example app listening on port http://localhost:${PORT}`);
+});
